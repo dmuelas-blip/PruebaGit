@@ -13,7 +13,7 @@ export default function WelcomeScreen() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Pantalla de Bienveni@</Text>
+      <Text style={styles.title}>Pantalla de Bienvenid@</Text>
 
       <Input
         placeholder="Escribe tu nombre"
