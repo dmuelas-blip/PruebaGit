@@ -1,11 +1,10 @@
-import React from 'react';
-import { SafeAreaView } from 'react-native';
-import WelcomeScreen from './src/screens/WelcomeScreen';
+import { GlobalProvider } from "./src/context/GlobalContext";
+import HomeScreen from "./src/screens/HomeScreen";
 
 export default function App() {
   return (
-    <SafeAreaView style={{ flex: 1 }}>
-      <WelcomeScreen />
-    </SafeAreaView>
+    <GlobalProvider>
+      <HomeScreen />
+    </GlobalProvider>
   );
 }
